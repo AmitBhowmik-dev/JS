@@ -16,5 +16,11 @@ function increaseCount() {
         } else if (count === 20) {
           alert("Your Instagram post gained 20 followers! Keep it up!");
         }
+        else if (count===0){
+            alert("followers reset");
+        }
       }
-      
+function resetCount(){
+    count=0;
+    displayCount();
+}
